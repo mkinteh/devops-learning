@@ -1,0 +1,4 @@
+Directory 'bash_demo' created.
+File 'demo.txt' created.
+File contents
+This file was created by a Bash script on Thu Dec  3 10:59:29 UTC 2026
