@@ -1,0 +1,4 @@
+Enter source directory:
+Backup directory created: backup_2026-12-03_11-58
+Copying .txt files...
+Backup complete! Files backed up: 3

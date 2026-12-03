@@ -1,0 +1,2 @@
+Enter source directory:
+Error: directory '/nope' does not exist.
