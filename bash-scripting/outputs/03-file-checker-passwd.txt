@@ -1,0 +1,5 @@
+Enter file name to check:
+File /etc/passwd exists
+File is readable
+File is not writable
+File is not executable
